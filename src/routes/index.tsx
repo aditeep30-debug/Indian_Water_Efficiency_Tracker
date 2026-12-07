@@ -100,14 +100,8 @@ function Home() {
           <IrrigationChart />
           <SourcesPanel />
         </main>
-        <footer className="border-t border-border px-4 py-8 text-center text-xs leading-relaxed text-muted md:px-6">
-          <p>
-            Jal Rekha compiles FAO, World Bank, WHO/UNICEF JMP, CWC, CGWB and Ministry of Jal Shakti
-            publications for 1990–2023. It is not an official government product.
-          </p>
-          <p className="mt-2 text-fg">
-            Developed by Aditee Puranik Deshpande
-          </p>
+        <footer className="border-t border-border px-4 py-6 text-center text-sm text-fg md:px-6">
+          <p>Jalrekha is not an official govt product. Developed by Aditee Puranik Deshpande</p>
           <p className="mt-1">
             <a href="mailto:aditeep3.0@gmail.com" className="text-accent hover:underline">
               aditeep3.0@gmail.com
