@@ -36,18 +36,18 @@ function Home() {
 
   return (
     <TooltipProvider delayDuration={200}>
-      <div id="top" className="min-h-dvh bg-bg text-fg">
+      <div id="top" className="min-h-dvh bg-sky-100 text-slate-800">
         <SiteHeader />
         <main className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-8 md:gap-10 md:px-6 md:py-12">
-          <section className="relative overflow-hidden rounded-2xl bg-surface px-5 py-8 shadow-border md:px-10 md:py-12">
+          <section className="relative overflow-hidden rounded-2xl bg-sky-50 px-5 py-8 shadow-border md:px-10 md:py-12">
             <div className="ledger-grid pointer-events-none absolute inset-0 opacity-40" />
             <div className="relative max-w-3xl">
-              <p className="text-xs tracking-widest text-accent uppercase">India · 1990–2023</p>
+              <p className="text-xs tracking-widest text-sky-700 uppercase">India · 1990–2023</p>
 
-              <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight md:text-6xl">
-                Jal Rekha
+              <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-sky-900 md:text-6xl">
+                Water Indicators: India and the world
               </h1>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg">
                 A ledger of water-efficiency achievements — farm, factory, tap and aquifer — with
                 the official number and the global number sitting in the same row. Where they
                 disagree, the disagreement is the story.
@@ -77,7 +77,7 @@ function Home() {
             </dl>
             <a
               href="#compare"
-              className="relative mt-8 inline-flex h-11 items-center gap-2 text-sm text-accent"
+              className="relative mt-8 inline-flex h-11 items-center gap-2 text-sm text-sky-700"
             >
               <Scale className="size-4" />
               Jump to ministry vs global table
@@ -100,10 +100,10 @@ function Home() {
           <IrrigationChart />
           <SourcesPanel />
         </main>
-        <footer className="border-t border-border px-4 py-6 text-center text-sm text-fg md:px-6">
+        <footer className="border-t border-sky-200 px-4 py-6 text-center text-sm text-slate-700 md:px-6">
           <p>Jalrekha is not an official govt product. Developed by Aditee Puranik Deshpande.</p>
           <p className="mt-1">
-            <a href="mailto:aditeep3.0@gmail.com" className="text-accent hover:underline">
+            <a href="mailto:aditeep3.0@gmail.com" className="text-sky-700 hover:underline">
               aditeep3.0@gmail.com
             </a>
           </p>
@@ -115,12 +115,12 @@ function Home() {
 
 function Kpi({ label, value, hint }: { label: string; value: string; hint: string }) {
   return (
-    <div className="rounded-xl bg-inset px-3 py-3 md:px-4">
-      <dt className="text-[11px] tracking-wide text-faint uppercase">{label}</dt>
-      <dd className="mt-1 font-display text-lg font-semibold tabular-nums tracking-tight md:text-xl">
+    <div className="rounded-xl bg-white/70 px-3 py-3 md:px-4">
+      <dt className="text-[11px] tracking-wide text-slate-500 uppercase">{label}</dt>
+      <dd className="mt-1 font-display text-lg font-semibold tabular-nums tracking-tight text-sky-900 md:text-xl">
         {value}
       </dd>
-      <p className="mt-1 text-xs text-muted">{hint}</p>
+      <p className="mt-1 text-xs text-slate-600">{hint}</p>
     </div>
   );
 }
