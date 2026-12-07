@@ -101,8 +101,8 @@ function Home() {
           <SourcesPanel />
         </main>
         <footer className="border-t border-border px-4 py-8 text-center text-xs leading-relaxed text-faint md:px-6">
-          Jal Rekha compiles FAO, World Bank, WHO/UNICEF JMP, CWC, CGWB and Ministry of Jal Shakti
-          publications for 1990–2023. It is not an official government product.
+          Jal Rekha compiles FAO, World Bank, WHO/UNICEF JMP, Indian CWC, CGWB and Ministry of Jal Shakti
+          publications for 1990–2023. It is not an official government product. Developed by Aditee Puranik Deshpande in scholarship towards 'water studies.'For further project commissions, email at aditeep3.0@gmail.com
         </footer>
       </div>
     </TooltipProvider>
