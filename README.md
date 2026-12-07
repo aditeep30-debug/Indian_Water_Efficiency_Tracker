@@ -11,9 +11,7 @@ Jal Rekha places official Indian figures and global datasets side-by-side so you
 
 ## Live Demo
 
-**https://indian-water-efficiency-tracker.vercel.app/**
-
-(If you are testing the latest V2 deployment, you can also check the V2 project URL from your Vercel dashboard.)
+**https://indian-water-efficiency-tracker-v2.vercel.app/**
 
 ## What you can explore
 
