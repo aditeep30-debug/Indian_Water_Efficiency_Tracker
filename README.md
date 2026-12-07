@@ -10,8 +10,10 @@ Jal Rekha places official Indian figures and global datasets side-by-side so you
 > **Note:** This is an independent educational project. It is not an official product of the Ministry of Jal Shakti or any government body.
 
 ## Live Demo
-https://indian-water-efficiency-tracker.vercel.app/
 
+**https://indian-water-efficiency-tracker.vercel.app/**
+
+(If you are testing the latest V2 deployment, you can also check the V2 project URL from your Vercel dashboard.)
 
 ## What you can explore
 
@@ -29,7 +31,7 @@ https://indian-water-efficiency-tracker.vercel.app/
 - KPI cards showing long-term change (e.g. FAO WUE, rural tap coverage, per-capita water)
 - Discrepancy table that classifies differences (real divergence, definition mismatch, directionally aligned, etc.)
 - Interactive charts for WUE, sectors, groundwater, access, and irrigation
-- Clean, dark-mode interface designed for clarity
+- Clean interface designed for clarity
 
 ## Data sources (1990–2023)
 
@@ -60,3 +62,4 @@ git clone https://github.com/aditeep30-debug/Indian_Water_Efficiency_Tracker.git
 cd Indian_Water_Efficiency_Tracker
 npm install
 npm run dev 
+```
