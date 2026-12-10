@@ -101,7 +101,7 @@ function Home() {
           <SourcesPanel />
         </main>
         <footer className="border-t border-sky-200 px-4 py-6 text-center text-sm text-slate-700 md:px-6">
-          <p>Jalrekha is not an official govt product. Developed by Aditee Puranik Deshpande.</p>
+          <p>Jalrekha is not an official govt product. Developed by Aditee Puranik.</p>
           <p className="mt-1">
             <a href="mailto:aditeep3.0@gmail.com" className="text-sky-700 hover:underline">
               aditeep3.0@gmail.com
