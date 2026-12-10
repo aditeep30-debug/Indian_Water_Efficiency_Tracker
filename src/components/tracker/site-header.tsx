@@ -1,12 +1,12 @@
 import { Droplets } from "lucide-react";
 
 const NAV = [
-  { href: "#ledger", label: "Efficiency" },
-  { href: "#compare", label: "Compare" },
-  { href: "#climate", label: "Climate" },
-  { href: "#groundwater", label: "Groundwater" },
-  { href: "#access", label: "Access" },
-  { href: "#sources", label: "Sources" },
+  { href: "#climate", label: "Climatic and event shocks" },
+  { href: "#ledger", label: "Shock years WUE in (USD/m³)" },
+  { href: "#compare", label: "Indian ministry data vs Global definitions" },
+  { href: "#groundwater", label: "Central Groundwater board data in Billion cubic cms." },
+  { href: "#access", label: "Access to drinking water and irrigation" },
+  { href: "#sources", label: "References" },
 ];
 
 export function SiteHeader() {
