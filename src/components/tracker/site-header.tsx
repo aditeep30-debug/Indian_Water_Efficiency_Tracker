@@ -1,7 +1,7 @@
 import { Droplets } from "lucide-react";
 
 const NAV = [
-  { href: "#climate", label: "Climatic and event shocks" },
+  { href: "#climate", label: "Climatic events and changes" },
   { href: "#ledger", label: "Shock years WUE in (USD/m³)" },
   { href: "#compare", label: "Indian ministry data vs Global definitions" },
   { href: "#groundwater", label: "Central Groundwater board data in Billion cubic cms." },
